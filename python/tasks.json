@@ -1,0 +1,76 @@
+[
+  {
+    "id": "97f35d31-0108-4e92-9252-a6f007e2b03b",
+    "title": "Do homework",
+    "description": "Math problems",
+    "priority": 2,
+    "status": "todo",
+    "created_at": "2025-08-13T11:02:53.070475",
+    "updated_at": "2025-08-13T11:02:53.070475",
+    "due_date": "2025-08-20T00:00:00",
+    "completed_at": null,
+    "tags": [
+      "school",
+      "urgent"
+    ]
+  },
+  {
+    "id": "a0b38ecd-d5ba-4a5e-ab75-265d14732caa",
+    "title": "My Task",
+    "description": "Testing",
+    "priority": 2,
+    "status": "todo",
+    "created_at": "2025-08-13T11:04:05.048272",
+    "updated_at": "2025-08-13T11:04:05.048272",
+    "due_date": "2024-01-31T00:00:00",
+    "completed_at": null,
+    "tags": [
+      "test",
+      "cli"
+    ]
+  },
+  {
+    "id": "8efc95a3-cf43-41c1-8cf8-8c0dc9de0c1c",
+    "title": "HR MEETING",
+    "description": "Employees",
+    "priority": 2,
+    "status": "todo",
+    "created_at": "2025-08-13T11:21:54.300318",
+    "updated_at": "2025-08-13T11:21:54.300318",
+    "due_date": "2025-08-13T00:00:00",
+    "completed_at": null,
+    "tags": [
+      "developement",
+      "leave"
+    ]
+  },
+  {
+    "id": "cfe01219-78b7-463f-8dbd-ab2dba25ee65",
+    "title": "Buy groceries",
+    "description": "Milk, eggs, bread",
+    "priority": 1,
+    "status": "todo",
+    "created_at": "2025-08-13T11:24:02.958107",
+    "updated_at": "2025-08-13T11:24:02.958107",
+    "due_date": "2025-08-15T00:00:00",
+    "completed_at": null,
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "03a81247-ac1c-419a-81f9-d4fda7f4abc3",
+    "title": "Prepare presentation",
+    "description": "Slides for meeting",
+    "priority": 3,
+    "status": "done",
+    "created_at": "2025-08-13T11:24:03.076782",
+    "updated_at": "2025-08-13T11:26:50.649021",
+    "due_date": "2025-08-25T00:00:00",
+    "completed_at": "2025-08-13T11:26:50.649021",
+    "tags": [
+      "work",
+      "important"
+    ]
+  }
+]
